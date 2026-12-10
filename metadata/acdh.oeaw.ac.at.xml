@@ -48,9 +48,9 @@
                                     Location="https://acdh.oeaw.ac.at/Shibboleth.sso/Login"
                                     index="2"/>
          <mdui:UIInfo>
-            <mdui:DisplayName xml:lang="en">ACDH-ÖAW Services for Digital Humanities</mdui:DisplayName>
+            <mdui:DisplayName xml:lang="en">ACDH-ÖAW Services for DH</mdui:DisplayName>
             <mdui:DisplayName xml:lang="de">ACDH-ÖAW Dienste für Digitale Geisteswissenschaften</mdui:DisplayName>
-            <mdui:Description xml:lang="en">Various services provided by the Austrian Centre for Digital Humanities of the Austrian Academy of Sciences (ACDH-ÖAW) (primarily in the context of the CLARIN initiative).</mdui:Description>
+            <mdui:Description xml:lang="en">Various services provided by ACDH-ÖAW, primarily in the context of the CLARIN initiative.</mdui:Description>
             <mdui:Description xml:lang="de">Verschiedene Dienste des österreichischen Zentrums für Digitale Geisteswissenschaften der Österreichischen Akademie der Wissenschaften (ACDH-ÖAW) (primär im Rahmen der CLARIN-Initiative).</mdui:Description>
             <mdui:InformationURL xml:lang="en">https://www.oeaw.ac.at/acdh/tools/</mdui:InformationURL>
             <mdui:InformationURL xml:lang="de">https://www.oeaw.ac.at/acdh/tools/</mdui:InformationURL>
