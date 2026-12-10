@@ -112,6 +112,9 @@ qlzByeJz468j8MMfalTTBXJbT8HQei4f+Q5A+/MPV9DydfOVvTNRXbKp/KwDYmrA
       <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
                                    Location="https://acdh.oeaw.ac.at/Shibboleth.sso/SAML2/POST"
                                    index="2"/>
+      <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
+                                   Location="https://teach.dariah.eu/Shibboleth.sso/SAML2/POST"
+                                   index="3"/>
       <md:AttributeConsumingService index="1">
          <md:ServiceName xml:lang="en">ACDH-ÖAW Services for Digital Humanities</md:ServiceName>
          <md:ServiceName xml:lang="de">ACDH-ÖAW Dienste für Digitale Geisteswissenschaften</md:ServiceName>
